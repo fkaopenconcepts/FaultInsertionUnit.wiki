@@ -15,15 +15,20 @@
 <hr />
 
 &nbsp;
-<p style="text-align: justify;"><strong><a href="http://opensource.kuefen.de/wp-content/uploads/2015/10/freeze.png"><img class="wp-image-181 alignright" src="http://opensource.kuefen.de/wp-content/uploads/2015/10/freeze.png" alt="freeze" width="200" height="140" /></a></strong><strong>Freeze</strong> The Freeze fault block does not let the signal through but instead constantly repeats the last value the signal had before the block got enabled.</p>
+
+<p style="text-align: justify;"><strong>Freeze</strong> The Freeze fault block does not let the signal through but instead constantly repeats the last value the signal had before the block got enabled.</p>
 <p style="text-align: justify;">setup parameters:</p>
 
 <ul style="text-align: justify;">
 	<li>Enable: activates the block</li>
 </ul>
 <p style="text-align: justify;">mathematical description:</p>
-<p style="text-align: justify;">[latex size=0 color=000000 background=ffffff]\displaystyle \tilde{sig}(t) = sig(T_{freeze})[/latex]  for [latex size=0 color=000000 background=ffffff]\displaystyle t&gt;T_{freeze}[/latex]</p>
-<p style="text-align: justify;"><strong><a href="http://opensource.kuefen.de/wp-content/uploads/2015/10/fixedvalue1.png"><img class="wp-image-197 alignright" src="http://opensource.kuefen.de/wp-content/uploads/2015/10/fixedvalue1.png" alt="fixedvalue" width="200" height="140" /></a>FixedValue</strong> This block is similar to the Freeze-block but instead of repeating the last signal value, the user can set the constant value freely.</p>
+<img src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/freeze1.png"/>   for   <img src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/freeze2.png"/>
+
+<a href="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/freeze.png"><img class="wp-image-181 alignright" src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/freeze.png" alt="freeze" width="200" height="140" /></a>
+
+
+<p style="text-align: justify;"><strong>FixedValue</strong> This block is similar to the Freeze-block but instead of repeating the last signal value, the user can set the constant value freely.</p>
 <p style="text-align: justify;">setup parameters:</p>
 
 <ul style="text-align: justify;">
@@ -31,8 +36,12 @@
 	<li>Value: constant value the signal shall represent</li>
 </ul>
 <p style="text-align: justify;">mathematical description:</p>
-<p style="text-align: justify;">[latex size=0 color=000000 background=ffffff]\displaystyle \tilde{sig}(t) = X_{fix}[/latex]</p>
-<p style="text-align: justify;"><strong><a href="http://opensource.kuefen.de/wp-content/uploads/2015/10/delay.png"><img class="wp-image-185 alignright" src="http://opensource.kuefen.de/wp-content/uploads/2015/10/delay.png" alt="delay" width="200" height="140" /></a>Delay</strong> In this block the signal gets delayed.</p>
+<img src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/fixed1.png"/>
+
+<a href="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/fixedvalue.png"><img class="wp-image-181 alignright" src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/fixedvalue.png" alt="fixed" width="200" height="140" /></a>
+
+
+<p style="text-align: justify;"><strong><a href="../images/delay.png"><img class="wp-image-185 alignright" src="../images/delay.png" alt="delay" width="200" height="140" /></a>Delay</strong> In this block the signal gets delayed.</p>
 <p style="text-align: justify;">setup parameters:</p>
 
 <ul style="text-align: justify;">
@@ -40,8 +49,12 @@
 	<li style="text-align: justify;">Delay: time (in seconds) by which the signal gets delayed</li>
 </ul>
 <p style="text-align: justify;">mathematical description:</p>
-<p style="text-align: justify;">[latex size=0 color=000000 background=ffffff]\displaystyle \tilde{sig}(t) = sig(t - T_{delay})[/latex]</p>
-<p style="text-align: justify;"><strong><a href="http://opensource.kuefen.de/wp-content/uploads/2015/10/offset.png"><img class="wp-image-183 alignright" src="http://opensource.kuefen.de/wp-content/uploads/2015/10/offset.png" alt="offset" width="200" height="140" /></a>Offset</strong> The Offset block adds an offset to the signal.</p>
+<img src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/delay1.png"/>
+
+<a href="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/delay.png"><img class="wp-image-181 alignright" src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/delay.png" alt="delay" width="200" height="140" /></a>
+
+
+<p style="text-align: justify;"><strong>Offset</strong> The Offset block adds an offset to the signal.</p>
 <p style="text-align: justify;">setup parameters:</p>
 
 <ul style="text-align: justify;">
@@ -49,8 +62,12 @@
 	<li>Value: offset value</li>
 </ul>
 <p style="text-align: justify;">mathematical description:</p>
-<p style="text-align: justify;">[latex size=0 color=000000 background=ffffff]\displaystyle \tilde{sig}(t) = sig(t)+X_{offset}[/latex]</p>
-<p style="text-align: justify;"><strong><a href="http://opensource.kuefen.de/wp-content/uploads/2015/10/drift.png"><img class="wp-image-180 alignright" src="http://opensource.kuefen.de/wp-content/uploads/2015/10/drift.png" alt="drift" width="200" height="140" /></a>Drift</strong> This block provides a constantly rising offset ("drift") and adds it to the signal until it reached its maximum variance.</p>
+<img src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/offset1.png"/>
+
+<a href="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/offset.png"><img class="wp-image-181 alignright" src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/offset.png" alt="offset" width="200" height="140" /></a>
+
+
+<p style="text-align: justify;"><strong>Drift</strong> This block provides a constantly rising offset ("drift") and adds it to the signal until it reached its maximum variance.</p>
 <p style="text-align: justify;">setup parameters:</p>
 
 <ul style="text-align: justify;">
@@ -59,10 +76,14 @@
 	<li>Time: defines the needed time until the maximum offset is reached</li>
 </ul>
 <p style="text-align: justify;">mathematical description:</p>
-<p style="text-align: justify;">[latex size=0 color=000000 background=ffffff]\displaystyle \tilde{sig}(t) = sig(t)[/latex]  for [latex size=0 color=000000 background=ffffff]\displaystyle t&lt;T_{0}[/latex]</p>
-<p style="text-align: justify;">[latex size=0 color=000000 background=ffffff]\displaystyle \tilde{sig}(t) = sig(t)+X_{drift}*\frac{t-T_{0}}{T_{drift}}[/latex]  for [latex size=0 color=000000 background=ffffff]\displaystyle T_{0}{\leq}t&lt;T_{0}+T_{drift}[/latex]</p>
-<p style="text-align: justify;">[latex size=0 color=000000 background=ffffff]\displaystyle \tilde{sig}(t) = sig(t)+X_{drift}[/latex]  for [latex size=0 color=000000 background=ffffff]\displaystyle t{\geq}T_{0}+T_{drift}[/latex]</p>
-<p style="text-align: justify;"><strong><a href="http://opensource.kuefen.de/wp-content/uploads/2015/10/slewrate.png"><img class="wp-image-184 alignright" src="http://opensource.kuefen.de/wp-content/uploads/2015/10/slewrate.png" alt="slewrate" width="200" height="140" /></a>SlewRate</strong> In this block the dynamic of the signal can be modified. This can be realised by setting a maximum/minimum slope for the signal. So everytime the signal is actually rising or falling more/less than the defined slope, the new signal will only folloew with the desired value.</p>
+<p><img src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/drift11.png"/>  for <img src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/drift12.png"/></p>
+<p><img src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/drift21.png"/> for <img src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/drift22.png"/></p>
+<p><img src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/drift31.png"/>  for <img src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/drift32.png"/></p>
+
+<a href="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/drift.png"><img class="wp-image-181 alignright" src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/drift.png" alt="drift" width="200" height="140" /></a>
+
+
+<p style="text-align: justify;"><strong>SlewRate</strong> In this block the dynamic of the signal can be modified. This can be realised by setting a maximum/minimum slope for the signal. So everytime the signal is actually rising or falling more/less than the defined slope, the new signal will only folloew with the desired value.</p>
 <p style="text-align: justify;">setup parameters:</p>
 
 <ul style="text-align: justify;">
@@ -70,10 +91,14 @@
 	<li>MaxSlewrate: defines maximum slope and at the same time minimum slope (with -MaxSlewrate)</li>
 </ul>
 <p style="text-align: justify;">mathematical description:</p>
-<p style="text-align: justify;">[latex size=0 color=000000 background=ffffff]\displaystyle \tilde{sig}(t_{n}) = sig(t_{n})[/latex]    for [latex size=0 color=000000 background=ffffff]\displaystyle -X_{-} \leq \tilde{sig}(t_{n-1}) - sig(t_{n}) \leq X_{+}[/latex]</p>
-<p style="text-align: justify;">[latex size=0 color=000000 background=ffffff]\displaystyle \tilde{sig}(t_{n}) = \tilde{sig}(t_{n-1}) + X_{+}[/latex]    for [latex size=0 color=000000 background=ffffff]\displaystyle sig(t_{n}) \geq \tilde{sig}(t_{n-1})[/latex]</p>
-<p style="text-align: justify;">[latex size=0 color=000000 background=ffffff]\displaystyle \tilde{sig}(t_{n}) = \tilde{sig}(t_{n-1}) - X_{-}[/latex]    for [latex size=0 color=000000 background=ffffff]\displaystyle sig(t_{n}) &lt; \tilde{sig}(t_{n-1})[/latex]</p>
-<p style="text-align: justify;"><strong><a href="http://opensource.kuefen.de/wp-content/uploads/2015/10/noise.png"><img class="wp-image-182 alignright" src="http://opensource.kuefen.de/wp-content/uploads/2015/10/noise.png" alt="noise" width="200" height="140" /></a>Noise</strong> This block uses a pre-defined lookup-table to add a reproducable noise pattern to the signal.</p>
+<p><img src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/slew11.png"/>  for <img src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/slew12.png"/></p>
+<p><img src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/slew21.png"/> for <img src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/slew22.png"/></p>
+<p><img src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/slew31.png"/>  for <img src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/slew32.png"/></p>
+
+<a href="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/slewrate.png"><img class="wp-image-181 alignright" src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/slewrate.png" alt="slewrate" width="200" height="140" /></a>
+
+
+<p style="text-align: justify;"><strong>Noise</strong> This block uses a pre-defined lookup-table to add a reproducable noise pattern to the signal.</p>
 <p style="text-align: justify;">setup parameters:</p>
 
 <ul style="text-align: justify;">
@@ -82,15 +107,22 @@
 	<li>Pattern: defines the step size in which the lookup-table will be gone through; allows different patterns</li>
 </ul>
 <p style="text-align: justify;">mathematical description:</p>
-<p style="text-align: justify;">[latex size=0 color=000000 background=ffffff]\displaystyle \tilde{sig} = sig(t)+f_{noise}(t)[/latex]</p>
-<p style="text-align: justify;"><strong><a href="http://opensource.kuefen.de/wp-content/uploads/2015/10/negate.png"><img class="wp-image-195 alignright" src="http://opensource.kuefen.de/wp-content/uploads/2015/10/negate.png" alt="negate" width="198" height="139" /></a>Negate</strong> The Negate block will build the complement of a digital signal.</p>
+<img src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/noise1.png"/>
+
+<a href="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/noise.png"><img class="wp-image-181 alignright" src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/noise.png" alt="noise" width="200" height="140" /></a>
+
+
+<p style="text-align: justify;"><strong>Negate</strong> The Negate block will build the complement of a digital signal.</p>
 <p style="text-align: justify;">setup parameters:</p>
 
 <ul style="text-align: justify;">
 	<li>Enable: activates the block</li>
 </ul>
 <p style="text-align: justify;">mathematical description:</p>
-<p style="text-align: justify;">[latex size=0 color=000000 background=ffffff]\displaystyle \tilde{sig} = \overline{sig(t)}[/latex]</p>
+<img src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/negate1.png"/>
+
+<a href="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/negate.png"><img class="wp-image-181 alignright" src="https://raw.githubusercontent.com/fkaopenconcepts/FaultInsertionUnit/master/images/negate.png" alt="negate" width="200" height="140" /></a>
+
 &nbsp;
 
 &nbsp;
